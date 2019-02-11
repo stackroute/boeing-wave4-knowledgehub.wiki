@@ -7,3 +7,4 @@ In the Sprint 1 review meeting, we will be demonstrating the following:
 6. POC of Voice to Text in Angular.
 7. As a Domain expert I should be able to login to the system/
 8. As a Domain Expert I should be able to upload a csv file to create the domain ontology.
+9. System should be able to extract data from pdf file and structure the data and publish it to kafka
