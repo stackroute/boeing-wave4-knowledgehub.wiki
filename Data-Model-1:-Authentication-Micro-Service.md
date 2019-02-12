@@ -1,4 +1,4 @@
 ## Admin Authentication Service
 ### Variable Names Data Types
-1. userId(String)
+1. adminLoginId(String)
 2. password(String) 
