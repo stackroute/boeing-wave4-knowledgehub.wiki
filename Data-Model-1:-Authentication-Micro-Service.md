@@ -1,8 +1,8 @@
 ## Admin Authentication Service
 ### Domain Parameter
-1. adminLoginId(String)
-2. adminLoginPassword(String)
+1. String adminLoginId
+2. String adminLoginPassword
 
 ### Service interface
-1. getAdminLoginCredential
-2. authenticateAdminPassword 
+1. String getAdminLoginCredential
+2. String authenticateAdminPassword 
