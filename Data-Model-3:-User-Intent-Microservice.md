@@ -1,11 +1,9 @@
+### User Intent Microservice
 Input:
-
-String searchString;
+1. searchString(Stirng)
 
 Output:
-
-String intentAndQuery [] = new String[2];
-
-intentAndQuery[0] = intent;
-
-intentAndQuery[1] = Query;
+1. String intentAndQuery [] = new String[2];
+2. intentAndQuery[0] = intent;
+3. intentAndQuery[1] = Query;
+4. return intentAndQuery;
