@@ -1,6 +1,6 @@
 Input:
 
-searchString(String)
+String searchString;
 
 Output:
 
