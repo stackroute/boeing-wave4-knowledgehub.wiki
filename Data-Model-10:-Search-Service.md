@@ -1,5 +1,9 @@
 Input:
-1. searchString(String)
+{
+searchString: String
+}
 
 Output Json:
-1. searchString(String)
+{
+searchString: String
+}
