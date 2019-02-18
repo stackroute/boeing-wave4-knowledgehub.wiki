@@ -1,7 +1,9 @@
 Input Json:
-1. documentId(String)
-2. documentText(String)
-3. documentMetaData(Json Object)
+{
+documentId : String,
+documentText : String,
+documentMetaData : {
+(Json Object)
 
 
 Output Json:
