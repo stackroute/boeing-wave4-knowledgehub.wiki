@@ -4,7 +4,7 @@ In Sprint 2 review meeting, we will be demonstrating the following:
 ## User Query Processed by NLP System
 
 
-## User Stories
+### User Stories:
 
 1. The system should be able to extract PDF and publish to Kafka.
 2. The system should have a micro service to extract paragraphs from text.
