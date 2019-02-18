@@ -9,5 +9,5 @@ Output Json:
 3. documentId(String)
 4. domain(String)
 5. concept(String)
-6. intentLevel(int)
+6. intentLevel(String)
 7. confidenceScore(int)
