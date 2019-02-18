@@ -1,7 +1,11 @@
 ## Admin Authentication Service
-Input :
-1. adminLoginId(Stirng)
-2. adminLoginPassword(Stirng)
+Input Json:
+UserInfo{
+adminLoginId : Stirng,
+adminLoginPassword : Stirng
+}
 
-Output :
-1. token(String)
+Output Json:
+JwtResponse{
+token : String
+}
