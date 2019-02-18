@@ -1,7 +1,9 @@
 In Sprint 2 review meeting, we will be demonstrating the following:
-# Domain Expert Logging in and Uploading PDF Documents and The system generating the knowledge graph
-# User Conversing with the System Bot
-# User Query Processed by NLP System
+## Domain Expert Logging in and Uploading PDF Documents and The system generating the knowledge graph
+## User Conversing with the System Bot
+## User Query Processed by NLP System
+
+
 ## User Stories
 
 1. The system should be able to extract PDF and publish to Kafka.
