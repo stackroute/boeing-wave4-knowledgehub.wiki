@@ -13,6 +13,6 @@ concept : String,
 
 intentLevel : String,
 
-confidenceScore :interrobang 
+confidenceScore : int 
 
 }
