@@ -1,4 +1,6 @@
 In the Sprint 1 review meeting, we will be demonstrating the following:
+
+#  User Stories
 1. System Architecture Design and data model should be closed
 2. POC of Kafka running in docker. One SpringBoot producer and one consumer exchanging messages, both running in docker.
 3. POC of Angular chat component two way communication with SpringBoot over WebSocket. Both angular and springboot running in docker
