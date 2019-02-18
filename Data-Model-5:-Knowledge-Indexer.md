@@ -1,8 +1,0 @@
-Input json:
-1. paragraphId(String)
-2. paragraphText(String)
-3. documentId(String)
-4. domain(String)
-5. concept(String)
-6. intentLevel(int)
-7. confidenceScore(int)
