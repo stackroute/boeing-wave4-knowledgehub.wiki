@@ -1,4 +1,4 @@
-Input:
+Input Json:
 {
 searchString: String
 }
