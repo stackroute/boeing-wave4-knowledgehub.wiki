@@ -5,6 +5,6 @@ paragraphText : String,
 documentId : String,
 domain : String,
 concept : String,
-intentLevel : int,
+intentLevel : String,
 confidenceScore :interrobang 
 }
