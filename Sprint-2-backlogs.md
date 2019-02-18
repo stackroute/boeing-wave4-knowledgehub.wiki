@@ -9,5 +9,7 @@ In Sprint 2 review meeting, we will be demonstrating the following:
 6. The system should have a micro service to populate the ontology with knowledge nodes.
 7. Authentication/JWT validation should be done at API gateway.
 8. The system should have a micro service to process search queries for concepts and Intents.
-9. The system should able to make conversation with users (Dailog flow)
+9. The system should able to make conversation with users (Dailog flow).
+10. The system should maintain a in-memory cache of graph that is synchronised on daily basis.
+11. The system should be deployed and accessible on AWS.
 
