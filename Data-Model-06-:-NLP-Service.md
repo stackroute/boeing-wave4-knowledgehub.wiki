@@ -7,5 +7,5 @@ searchString : Stirng
 Output Json:
 {
 intentLevel : int,
-query : String
+concept : String
 }
