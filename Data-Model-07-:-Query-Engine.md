@@ -1,8 +1,12 @@
 ### DataMode for content provide microservice
 Input Json:
 {
-intentLevel : int,
-query : String
+intent : String,
+
+concept : String, 
+
+userId:String
+
 }
 
 Output:
