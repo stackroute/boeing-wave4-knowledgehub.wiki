@@ -1,4 +1,4 @@
-# **Cypher Query to Load the CSV file and create the Concept graph**
+# **Cypher Query to Load the CSV file and to create the Concept graph**
 
 LOAD CSV WITH HEADERS FROM "https://s3.ap-south-1.amazonaws.com/knowledge-hub/SpringFrameworkOntology.csv" AS row
 CREATE (:Concept {Id1: row.identity, name: row.name,parent_id: row.parentId,relation:row.parentRelation,type: row.type,
@@ -11,7 +11,7 @@ match (parent:Concept)
 where parent.parent_id = child.Id1
 create (parent)-[:subconceptOf]->(child)
 
-# **Cypher Query to Load the CSV file and create the Intent graph**
+# **Cypher Query to Load the CSV file and to create the Intent graph**
 
 ### TrialLevel.csv
 
